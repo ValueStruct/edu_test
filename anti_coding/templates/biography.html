@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="container" style="padding-top: 4rem;">
+    <h2>Biography</h2>
+    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; align-items: start;">
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Immanuel_Kant_%28painted_portrait%29.jpg"
+                alt="Immanuel Kant" style="width: 100%; border-radius: 4px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <div style="margin-top: 1rem; font-size: 0.9rem; color: #666;">
+                <strong>Born:</strong> April 22, 1724, Königsberg, Prussia<br>
+                <strong>Died:</strong> February 12, 1804, Königsberg, Prussia<br>
+                <strong>Era:</strong> Age of Enlightenment
+            </div>
+        </div>
+        <div>
+            <p>Immanuel Kant was born in 1724 in Königsberg, Prussia (now Kaliningrad, Russia). He spent his entire life
+                in this city, never traveling more than 100 miles from his birthplace, yet his thoughts traveled the
+                world.</p>
+
+            <h3>Early Life</h3>
+            <p>Born into a modest family, Kant showed an early aptitude for study. He attended the Collegium
+                Fridericianum and later the University of Königsberg. He struggled financially after his father's death
+                and worked as a private tutor for several years.</p>
+
+            <h3>The Silent Decade & The Critiques</h3>
+            <p>After a long period of silence known as his "silent decade," he published his masterpiece, the
+                <em>Critique of Pure Reason</em>, in 1781. This work revolutionized philosophy by proposing that the
+                mind shapes our experience of reality.</p>
+
+            <h3>Later Years</h3>
+            <p>Kant continued to write and lecture until his health declined. He died in 1804, leaving a legacy that
+                would shape the course of philosophy for centuries. His last words were reportedly "Es ist gut" (It is
+                good).</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

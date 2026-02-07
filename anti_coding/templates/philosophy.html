@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="container" style="padding-top: 4rem;">
+    <h2>Key Philosophical Concepts</h2>
+    <p style="text-align: center; max-width: 700px; margin: 0 auto 3rem;">Kant's philosophy is often divided into his
+        three "Critiques," addressing knowledge, ethics, and aesthetics.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+
+        <div style="background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3>Transcendental Idealism</h3>
+            <p>Argues that the human mind perceives the world not as it is in itself (noumena), but as it appears to us
+                (phenomena), structured by space and time.</p>
+        </div>
+
+        <div style="background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3>Categorical Imperative</h3>
+            <p>The central concept of his moral philosophy. It is an absolute, unconditional requirement that must be
+                obeyed in all circumstances and is justified as an end in itself.</p>
+            <em style="display: block; margin-top: 1rem; color: var(--color-secondary);">"Act only according to that
+                maxim by which you can at the same time will that it should become a universal law."</em>
+        </div>
+
+        <div style="background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3>Aesthetics & Teleology</h3>
+            <p>In the <em>Critique of Judgment</em>, Kant explores the nature of beauty and the sublime, as well as the
+                apparent purposefulness in nature.</p>
+        </div>
+
+        <div style="background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3>Sapere Aude</h3>
+            <p>"Dare to know!" - The motto of the Enlightenment. Kant defined Enlightenment as man's emergence from his
+                self-imposed immaturity.</p>
+        </div>
+
+    </div>
+</section>
+{% endblock %}

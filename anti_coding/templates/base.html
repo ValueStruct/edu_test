@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immanuel Kant - {{ page_title }}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo"><a href="/">Immanuel Kant</a></h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="/" {% if request.url.path == "/" %}class="active"{% endif %}>Home</a></li>
+                    <li><a href="/biography" {% if request.url.path == "/biography" %}class="active"{% endif %}>Biography</a></li>
+                    <li><a href="/philosophy" {% if request.url.path == "/philosophy" %}class="active"{% endif %}>Philosophy</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 Kant Philosophy Tribute. Designed for educational purposes.</p>
+            <p class="quote-tiny">"Sapere Aude! (Dare to know!)"</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
